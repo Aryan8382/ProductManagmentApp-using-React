@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": "f2b5",
+      "title": "iphone 17",
+      "price": "10",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MGFC4?wid=532&hei=582&fmt=png-alpha&.v=1757972329368",
+      "category": "Mobile-cover"
+    },
+    {
+      "id": "b6d1",
+      "title": "Apple Watch Series 11 GPS + Cellular, 46mm Jet Black Aluminum Case with Black Sport Band - Apple Brand: Apple",
+      "price": "134",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/s11-case-unselect-gallery-1-202509_FMT_WHH?wid=752&hei=720&fmt=p-jpg&qlt=80&.v=WldDSmZlQ1ladGVha0lMWUJJK2M4ZHlVRllKam5abHNZRGludXlMbytKNkRJVkhQQ0N6Q09QcU54endHRjdsd1ovcWdSWUQxempSa2dIVnhsNHVhN3ZXdlJRYjdSZWJHVUh4aFVDb0hhVVVhM1JyMFBWM3V6NENSRWJ1SG1sRVo",
+      "category": "Watch"
+    },
+    {
+      "id": "f2d8",
+      "title": "Apple iPhone 17 Pro Max ",
+      "price": "169",
+      "image": "https://www.mobileana.com/wp-content/uploads/2025/06/Apple-iPhone-17-Pro-Max-Cosmic-Orange.webp",
+      "category": "mobile"
+    }
+  ]
+}
